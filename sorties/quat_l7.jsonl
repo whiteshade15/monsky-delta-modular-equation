@@ -1,0 +1,16 @@
+{"l": 7, "discriminant_trace_form_abs_det": "49", "attendu": 49}
+{"l": 7, "N": 2, "|O^x|": 4, "e": 2, "#nrd=N": 12, "nonresidue_t2": 3, "c_multiplicities": {"1+0t": 2, "6+0t": 1}, "total": 3, "n+": 2, "n-": 1, "a-b": null}
+{"l": 7, "N": 3, "|O^x|": 4, "e": 2, "#nrd=N": 16, "nonresidue_t2": 3, "c_multiplicities": {"0+3t": 2, "0+4t": 2}, "total": 4, "n+": 0, "n-": 0}
+{"l": 7, "N": 5, "|O^x|": 4, "e": 2, "#nrd=N": 24, "nonresidue_t2": 3, "c_multiplicities": {"0+3t": 3, "0+4t": 3}, "total": 6, "n+": 0, "n-": 0}
+{"l": 7, "N": 11, "|O^x|": 4, "e": 2, "#nrd=N": 48, "nonresidue_t2": 3, "c_multiplicities": {"1+0t": 8, "6+0t": 4}, "total": 12, "n+": 8, "n-": 4, "a-b": 2}
+{"l": 7, "N": 13, "|O^x|": 4, "e": 2, "#nrd=N": 56, "nonresidue_t2": 3, "c_multiplicities": {"0+3t": 7, "0+4t": 7}, "total": 14, "n+": 0, "n-": 0}
+{"l": 7, "N": 17, "|O^x|": 4, "e": 2, "#nrd=N": 72, "nonresidue_t2": 3, "c_multiplicities": {"0+3t": 9, "0+4t": 9}, "total": 18, "n+": 0, "n-": 0}
+{"l": 7, "N": 19, "|O^x|": 4, "e": 2, "#nrd=N": 80, "nonresidue_t2": 3, "c_multiplicities": {"0+3t": 10, "0+4t": 10}, "total": 20, "n+": 0, "n-": 0}
+{"l": 7, "N": 23, "|O^x|": 4, "e": 2, "#nrd=N": 96, "nonresidue_t2": 3, "c_multiplicities": {"1+0t": 16, "6+0t": 8}, "total": 24, "n+": 16, "n-": 8, "a-b": 4}
+{"l": 7, "N": 29, "|O^x|": 4, "e": 2, "#nrd=N": 120, "nonresidue_t2": 3, "c_multiplicities": {"1+0t": 16, "6+0t": 14}, "total": 30, "n+": 16, "n-": 14, "a-b": 1}
+{"l": 7, "N": 31, "|O^x|": 4, "e": 2, "#nrd=N": 128, "nonresidue_t2": 3, "c_multiplicities": {"0+3t": 16, "0+4t": 16}, "total": 32, "n+": 0, "n-": 0}
+{"l": 7, "N": 37, "|O^x|": 4, "e": 2, "#nrd=N": 152, "nonresidue_t2": 3, "c_multiplicities": {"1+0t": 16, "6+0t": 22}, "total": 38, "n+": 16, "n-": 22, "a-b": -3}
+{"l": 7, "N": 41, "|O^x|": 4, "e": 2, "#nrd=N": 168, "nonresidue_t2": 3, "c_multiplicities": {"0+3t": 21, "0+4t": 21}, "total": 42, "n+": 0, "n-": 0}
+{"l": 7, "N": 43, "|O^x|": 4, "e": 2, "#nrd=N": 176, "nonresidue_t2": 3, "c_multiplicities": {"1+0t": 16, "6+0t": 28}, "total": 44, "n+": 16, "n-": 28, "a-b": -6}
+{"l": 7, "N": 47, "|O^x|": 4, "e": 2, "#nrd=N": 192, "nonresidue_t2": 3, "c_multiplicities": {"0+3t": 24, "0+4t": 24}, "total": 48, "n+": 0, "n-": 0}
+{"l": 7, "N": 53, "|O^x|": 4, "e": 2, "#nrd=N": 216, "nonresidue_t2": 3, "c_multiplicities": {"1+0t": 22, "6+0t": 32}, "total": 54, "n+": 22, "n-": 32, "a-b": -5}

@@ -1,0 +1,4 @@
+l= 3 famille a2=[0, 1] a4=[-1] a6=[0] : disc(0) != 0 : True ; j(0) = 0 (j0 = 0) ; ord_t Hasse = 1 ; v_t(j - j0) = 6 ; |Aut E0| = 12 ; e = 6
+l= 5 famille a2=[0] a4=[0, 1] a6=[1] : disc(0) != 0 : True ; j(0) = 0 (j0 = 0) ; ord_t Hasse = 1 ; v_t(j - j0) = 3 ; |Aut E0| = 6 ; e = 3
+l= 7 famille a2=[0, 1] a4=[1] a6=[0] : disc(0) != 0 : True ; j(0) = 6 (j0 = 6) ; ord_t Hasse = 1 ; v_t(j - j0) = 2 ; |Aut E0| = 4 ; e = 2
+l=13 famille a2=[0] a4=[1, 1] a6=[4] : disc(0) != 0 : True ; j(0) = 5 (j0 = 5) ; ord_t Hasse = 1 ; v_t(j - j0) = 1 ; |Aut E0| = 2 ; e = 1

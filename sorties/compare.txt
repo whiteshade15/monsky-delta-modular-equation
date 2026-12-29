@@ -1,0 +1,55 @@
+l= 3 N=  2 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 3 N=  5 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 3 N=  7 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 3 N= 11 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 3 N= 13 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 3 N= 17 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 3 N= 19 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 3 N= 23 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 3 N= 29 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 3 N= 31 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 3 N= 37 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 3 N= 41 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 3 N= 43 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 5 N=  2 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 5 N=  3 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 5 N=  7 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 5 N= 11 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 5 N= 13 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 5 N= 17 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 5 N= 19 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 5 N= 23 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 5 N= 29 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 5 N= 31 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 5 N= 37 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 5 N= 41 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 5 N= 43 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 7 N=  2 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:None
+l= 7 N=  3 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 7 N=  5 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 7 N= 11 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True a-b=2 r=2
+l= 7 N= 13 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 7 N= 17 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 7 N= 19 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 7 N= 23 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True a-b=4 r=4
+l= 7 N= 29 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True a-b=1 r=1
+l= 7 N= 31 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 7 N= 37 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True a-b=-3 r=-3
+l= 7 N= 41 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 7 N= 43 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True a-b=-6 r=-6
+l= 7 N= 47 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True
+l= 7 N= 53 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True a-b=-5 r=-5
+l=13 N=  2 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:None exposants {'2': 0, '-5': 1}
+l=13 N=  3 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True exposants {'5': 1, '6': 1}
+l=13 N=  5 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True exposants {'2': 1, '-6': 1, '-5': 1}
+l=13 N=  7 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True exposants {'2': 1, '-6': 2, '-3': 1}
+l=13 N= 11 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True exposants {'2': 2, '-6': 1, '-5': 1, '-3': 2}
+l=13 N= 17 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True exposants {'3': 3, '5': 1, '6': 4, '-2': 1}
+l=13 N= 19 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True exposants {'2': 2, '-6': 1, '-5': 4, '-3': 3}
+l=13 N= 23 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True exposants {'3': 5, '5': 3, '6': 3, '-2': 1}
+l=13 N= 29 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True exposants {'3': 7, '5': 4, '6': 2, '-2': 2}
+l=13 N= 31 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True exposants {'2': 3, '-6': 2, '-5': 4, '-3': 7}
+l=13 N= 37 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True exposants {'2': 1, '-6': 7, '-5': 6, '-3': 5}
+l=13 N= 41 (N/l)=-1 noyau1&deg=True H*=quaternions:True conjecture:True exposants {'2': 4, '-6': 5, '-5': 3, '-3': 9}
+l=13 N= 43 (N/l)=+1 noyau1&deg=True H*=quaternions:True conjecture:True exposants {'3': 4, '5': 7, '6': 6, '-2': 5}
+54 cas, 0 écarts

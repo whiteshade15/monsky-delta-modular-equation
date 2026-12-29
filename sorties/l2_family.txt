@@ -1,0 +1,1 @@
+l=2 famille y^2 + t xy + y = x^3 : Delta(0) mod 2 = 1 ; Hasse = a1 = t (zéro simple) ; v_t(j - 0) = 12 (e attendu = 12)

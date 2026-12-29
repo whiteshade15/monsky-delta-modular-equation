@@ -1,0 +1,8 @@
+3 noyau 1 degré 4 H* = (x+y)^(N+1) : True
+5 noyau 1 degré 6 H* = (x+y)^(N+1) : True
+7 noyau 1 degré 8 H* = (x+y)^(N+1) : True
+11 noyau 1 degré 12 H* = (x+y)^(N+1) : True
+13 noyau 1 degré 14 H* = (x+y)^(N+1) : True
+17 noyau 1 degré 18 H* = (x+y)^(N+1) : True
+19 noyau 1 degré 20 H* = (x+y)^(N+1) : True
+23 noyau 1 degré 24 H* = (x+y)^(N+1) : True

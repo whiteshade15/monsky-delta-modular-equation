@@ -1,0 +1,10 @@
+NMAX = 400
+T(n) = 4 a_n(f) pour tout n <= NMAX : True  (écarts : [])
+a_n(f) entiers : True ; parties imaginaires nulles : True
+courbe E : discriminant = -343, j = -3375 ; a_p(E) = a_p(f) pour p <= NMAX, p != 7 : True ([])
+a_p(f) = 2r (r = 1,2,4 mod 7) pour p <= NMAX, (p/7) = 1 : True ([])
+a_n(f), n = 1..20 : [1, 1, 0, -1, 0, 0, 0, -3, -3, 0, 4, 0, 0, 0, 0, -1, 0, -3, 0, 0]
+T(n), n = 1..12 : [(4, 0), (4, 0), (0, 0), (-4, 0), (0, 0), (0, 0), (0, 0), (-12, 0), (-12, 0), (0, 0), (16, 0), (0, 0)]
+[PSL2(Z) : Gamma(49)/±1] = 57624 ; borne de Sturm poids 2 = 9604 en q^(1/49) = 196 en q
+[PSL2(Z) : ±Gamma_1(49)] = 1176 ; borne de Sturm poids 2 = 196 en q
+genre de X_0(49) = 1

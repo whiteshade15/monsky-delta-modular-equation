@@ -1,0 +1,5 @@
+2 0 E4^3 - j0*Delta = 1 + O(q^300) mod l : True
+3 0 E4^3 - j0*Delta = 1 + O(q^300) mod l : True
+5 0 E4^3 - j0*Delta = 1 + O(q^300) mod l : True
+7 -1 E4^3 - j0*Delta = 1 + O(q^300) mod l : True
+13 5 E4^3 - j0*Delta = 1 + O(q^300) mod l : True
